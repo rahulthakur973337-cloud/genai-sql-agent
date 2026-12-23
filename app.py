@@ -41,7 +41,7 @@ def extract_markdown_table_to_csv(text):
 
 # 1. Page configuration
 st.set_page_config(
-    page_title="GenAI SQL Database Assistant",
+    page_title="SQL Agent",
     page_icon="🗄️",
     layout="wide",
 )
@@ -77,7 +77,7 @@ with st.sidebar:
         st.rerun()
 
 # 3. Main title
-st.title("🗄️ GenAI SQL Database Assistant")
+st.title("🗄️ SQL Agent")
 st.caption("Ask questions about your database in plain English — powered by Groq & LangChain")
 
 # 4. Initialize chat history
